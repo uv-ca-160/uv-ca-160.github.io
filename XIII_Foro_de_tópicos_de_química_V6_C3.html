@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XIII Foro de Tópicos de Química - Universidad Veracruzana</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos generales con identidad UV - Optimizado para móvil */
+        :root {
+            --uv-azul: #003366;
+            --uv-oro: #D4AF37;
+            --uv-blanco: #FFFFFF;
+            --uv-gris: #666666;
+            --uv-gris-claro: #F5F5F5;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            background-color: var(--uv-blanco);
+            color: #333;
+            line-height: 1.6;
+            padding-top: 0;
+        }
+        
+        .container {
+            width: 95%;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 10px;
+        }
+        
+        section {
+            padding: 40px 0;
+        }
+        
+        h1, h2, h3 {
+            margin-bottom: 15px;
+            color: var(--uv-azul);
+            font-weight: 700;
+        }
+        
+        h1 {
+            font-size: 1.8rem;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            font-size: 1.3rem;
+        }
+        
+        p {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--uv-azul);
+            color: var(--uv-blanco);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            width: 100%;
+            text-align: center;
+            margin: 5px 0;
+        }
+        
+        .btn:hover {
+            background-color: #002244;
+        }
+        
+        .btn-accent {
+            background-color: var(--uv-oro);
+            color: var(--uv-azul);
+        }
+        
+        .btn-accent:hover {
+            background-color: #b8941f;
+        }
+        
+        /* Header móvil */
+        header {
+            background-color: var(--uv-azul);
+            color: var(--uv-blanco);
+            padding: 12px 0;
+            position: relative;
+            width: 100%;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .uv-logo {
+            height: 50px;
+            margin-bottom: 8px;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-main {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--uv-blanco);
+        }
+        
+        .logo-sub {
+            font-size: 0.8rem;
+            color: var(--uv-oro);
+            font-weight: 500;
+        }
+        
+        nav {
+            width: 100%;
+        }
+        
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        nav ul li {
+            margin: 0;
+        }
+        
+        nav ul li a {
+            color: var(--uv-blanco);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 0.85rem;
+            padding: 5px 8px;
+            display: block;
+        }
+        
+        nav ul li a:hover {
+            color: var(--uv-oro);
+        }
+        
+        .mobile-menu {
+            display: none;
+        }
+        
+        /* Hero Section móvil */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--uv-blanco);
+            text-align: center;
+            padding: 40px 0 30px;
+            margin-top: 0;
+        }
+        
+        .hero h1 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--uv-blanco);
+        }
+        
+        .hero p {
+            font-size: 0.95rem;
+            margin: 0 auto 20px;
+        }
+        
+        .hero-logo {
+            max-width: 150px;
+            margin: 0 auto 20px;
+        }
+        
+        /* Sección Acerca del Evento móvil */
+        .about {
+            background-color: var(--uv-blanco);
+        }
+        
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .about-text {
+            width: 100%;
+        }
+        
+        .about-image {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Sección Programa móvil */
+        .program {
+            background-color: var(--uv-gris-claro);
+        }
+        
+        .program-tabs {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .tab {
+            padding: 12px 15px;
+            cursor: pointer;
+            font-weight: 600;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+            color: var(--uv-gris);
+            text-align: center;
+        }
+        
+        .tab.active {
+            border-bottom: 3px solid var(--uv-azul);
+            color: var(--uv-azul);
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .schedule-item {
+            background: var(--uv-blanco);
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            border-left: 4px solid var(--uv-azul);
+        }
+        
+        .schedule-time {
+            font-weight: 600;
+            color: var(--uv-azul);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .schedule-details {
+            width: 100%;
+        }
+        
+        /* Sección Ponentes móvil */
+        .speakers {
+            background-color: var(--uv-blanco);
+        }
+        
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        
+        .carousel {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .speaker-card {
+            min-width: 85%;
+            margin: 0 10px;
+            background: var(--uv-gris-claro);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--uv-azul);
+        }
+        
+        .speaker-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .speaker-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .speaker-card:hover .speaker-image img {
+            transform: scale(1.1);
+        }
+        
+        .speaker-info {
+            padding: 15px;
+        }
+        
+        .speaker-name {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--uv-azul);
+        }
+        
+        .speaker-title {
+            color: var(--uv-oro);
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .carousel-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .carousel-btn {
+            background: var(--uv-azul);
+            color: var(--uv-blanco);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin: 0 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .carousel-btn:hover {
+            background: var(--uv-oro);
+            color: var(--uv-azul);
+        }
+        
+        /* Sección Registro móvil */
+        .registration {
+            background-color: var(--uv-gris-claro);
+        }
+        
+        .registration-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .registration-info {
+            width: 100%;
+        }
+        
+        .registration-form {
+            width: 100%;
+            background: var(--uv-blanco);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--uv-azul);
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--uv-azul);
+            font-size: 0.9rem;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .registration-instructions {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            border-left: 4px solid var(--uv-azul);
+        }
+        
+        .registration-instructions h3 {
+            color: var(--uv-azul);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .google-form-container {
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .google-form-btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: var(--uv-oro);
+            color: var(--uv-azul);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+        
+        .google-form-btn:hover {
+            background-color: #b8941f;
+        }
+        
+        .form-note {
+            font-size: 0.8rem;
+            color: var(--uv-gris);
+            margin-top: 10px;
+        }
+        
+        /* Sección Comité Organizador móvil */
+        .committee {
+            background-color: var(--uv-blanco);
+            padding: 40px 0;
+        }
+        
+        .committee-section {
+            margin-bottom: 25px;
+        }
+        
+        .committee-members {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        
+        .committee-member {
+            background: var(--uv-gris-claro);
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-left: 4px solid var(--uv-azul);
+        }
+        
+        .committee-member h4 {
+            color: var(--uv-azul);
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+        
+        .committee-member p {
+            color: var(--uv-oro);
+            font-weight: 500;
+            margin-bottom: 0;
+            font-size: 0.85rem;
+        }
+        
+        /* Footer móvil */
+        footer {
+            background-color: var(--uv-azul);
+            color: var(--uv-blanco);
+            padding: 30px 0 15px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+        
+        .footer-section {
+            width: 100%;
+            padding: 0 10px;
+            margin-bottom: 20px;
+        }
+        
+        .footer-section h3 {
+            color: var(--uv-blanco);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 8px;
+        }
+        
+        .footer-section ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.85rem;
+        }
+        
+        .footer-section ul li a:hover {
+            color: var(--uv-oro);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .social-icons a {
+            color: var(--uv-blanco);
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--uv-oro);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.75rem;
+        }
+        
+        .uv-link {
+            color: var(--uv-oro);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .uv-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Mejoras para mejor experiencia móvil */
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        /* Estilos para pantallas más grandes (opcional) */
+        @media (min-width: 768px) {
+            .container {
+                width: 90%;
+                max-width: 1200px;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                width: auto;
+                display: inline-block;
+            }
+            
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+            
+            .logo-container {
+                flex-direction: row;
+                margin-bottom: 0;
+            }
+            
+            .uv-logo {
+                margin-right: 15px;
+                margin-bottom: 0;
+            }
+            
+            nav ul {
+                flex-wrap: nowrap;
+            }
+            
+            .about-content, .registration-container {
+                flex-direction: row;
+            }
+            
+            .committee-members {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+            
+            .footer-content {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header móvil -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <!-- Logo de Química Básica y Aplicada -->
+                <img src="Logo_UV.png" alt="Logo Química Básica y Aplicada" class="uv-logo" onerror="this.style.display='none'">
+                <div class="logo-text">
+                    <div class="logo-main">UNIVERSIDAD VERACRUZANA</div>
+                    <div class="logo-sub">XIII Foro de Química</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#acerca">Acerca</a></li>
+                    <li><a href="#programa">Programa</a></li>
+                    <li><a href="#ponentes">Ponentes</a></li>
+                    <li><a href="#registro">Registro</a></li>
+                    <li><a href="#comite">Comité</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section móvil -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <!-- Logo de Química Básica y Aplicada en el hero -->
+            <div class="hero-logo">
+                <img src="Logo_CA_160.png" alt="Logo Química Básica y Aplicada" style="max-width: 150%;" onerror="this.style.display='none'">
+            </div>
+            <h1>XIII Foro de Tópicos de Química</h1>
+            <p>Explorando las fronteras del conocimiento químico</p>
+            <p><strong>6 y 7 de Noviembre de 2025</strong></p>
+            <p>Facultad de Ciencias Químicas UV<br>Región Orizaba-Córdoba</p>
+            <a href="#registro" class="btn btn-accent">Regístrate Ahora</a>
+        </div>
+    </section>
+
+    <!-- Acerca del Evento móvil -->
+    <section id="acerca" class="about">
+        <div class="container">
+            <h2>Acerca del Evento</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>El <strong>XIII Foro de Tópicos de Química</strong> es un evento académico organizado por la <a href="https://www.uv.mx/orizaba/cq/" class="uv-link" target="_blank">Facultad de Ciencias Químicas de la Universidad Veracruzana</a>, Región Orizaba-Córdoba.</p>
+                    <p>Durante dos días, investigadores, estudiantes y profesionales compartirán conocimientos a través de conferencias magistrales, presentaciones orales y un concurso de carteles.</p>
+                    <p>Este foro está dirigido a estudiantes de licenciatura y posgrado, investigadores y profesionales interesados en los desarrollos más actuales de la química.</p>
+                    <a href="#programa" class="btn">Ver Programa Completo</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Laboratorio de química">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programa móvil -->
+    <section id="programa" class="program">
+        <div class="container">
+            <h2>Programa del Evento</h2>
+            <div class="program-tabs">
+                <div class="tab active" data-day="day1">Jueves 6 Nov</div>
+                <div class="tab" data-day="day2">Viernes 7 Nov</div>
+            </div>
+            
+            <div id="day1" class="tab-content active">
+                <div class="schedule-item">
+                    <div class="schedule-time">8:30 - 9:00</div>
+                    <div class="schedule-details">
+                        <h3>Registro de participantes</h3>
+                        <p>Recepción y acreditación de asistentes</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">9:00 - 9:30</div>
+                    <div class="schedule-details">
+                        <h3>Bienvenida e inauguración</h3>
+                        <p>Ceremonia de apertura del evento</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">9:30 - 11:00</div>
+                    <div class="schedule-details">
+                        <h3>Conferencias magistrales</h3>
+                        <p>Presentaciones de investigadores destacados</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">11:00 - 11:30</div>
+                    <div class="schedule-details">
+                        <h3>Coffee break y concurso de carteles</h3>
+                        <p>Refrigerio y evaluación de trabajos en cartel</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">11:30 - 14:00</div>
+                    <div class="schedule-details">
+                        <h3>Presentaciones orales</h3>
+                        <p>Exposición de trabajos de investigación</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="day2" class="tab-content">
+                <div class="schedule-item">
+                    <div class="schedule-time">9:00 - 11:00</div>
+                    <div class="schedule-details">
+                        <h3>Conferencias magistrales</h3>
+                        <p>Presentaciones de investigadores destacados</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">11:00 - 11:30</div>
+                    <div class="schedule-details">
+                        <h3>Coffee break y concurso de carteles</h3>
+                        <p>Refrigerio y evaluación de trabajos en cartel</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">11:30 - 13:30</div>
+                    <div class="schedule-details">
+                        <h3>Presentaciones orales</h3>
+                        <p>Exposición de trabajos de investigación</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">13:30 - 14:00</div>
+                    <div class="schedule-details">
+                        <h3>Clausura y premiación</h3>
+                        <p>Ceremonia de clausura y entrega de reconocimientos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ponentes móvil -->
+    <section id="ponentes" class="speakers">
+        <div class="container">
+            <h2>Nuestros Ponentes</h2>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Dr. Alejandro Martínez">
+                        </div>
+                        <div class="speaker-info">
+                            <h3 class="speaker-name">Dra. Alejandra Martínez</h3>
+                            <p class="speaker-title">Investigador en Química Orgánica</p>
+                            <p>Especialista en síntesis de compuestos bioactivos.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Dra. Sofía Ramírez">
+                        </div>
+                        <div class="speaker-info">
+                            <h3 class="speaker-name">Dra. Sofía Ramírez</h3>
+                            <p class="speaker-title">Experta en Química Analítica</p>
+                            <p>Desarrollo de métodos analíticos para detección de contaminantes.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Dr. Roberto Hernández">
+                        </div>
+                        <div class="speaker-info">
+                            <h3 class="speaker-name">Dr. Roberto Hernández</h3>
+                            <p class="speaker-title">Especialista en Nanomateriales</p>
+                            <p>Investigación en aplicaciones de nanomateriales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registro móvil -->
+    <section id="registro" class="registration">
+        <div class="container">
+            <h2>Registro</h2>
+            <div class="registration-container">
+                <div class="registration-info">
+                    <h3>Inscríbete al Foro</h3>
+                    <p>Completa el formulario de registro para asegurar tu participación.</p>
+                    <p>La participación incluye:</p>
+                    <ul>
+                        <li>Acceso a todas las sesiones</li>
+                        <li>Material digital del evento</li>
+                        <li>Coffee breaks</li>
+                        <li>Constancia de participación</li>
+                    </ul>
+                    <p><strong>Cupo limitado. ¡Regístrate pronto!</strong></p>
+                    
+                    <div class="registration-instructions">
+                        <h3>Instrucciones de Registro</h3>
+                        <p>Para completar tu registro, acude con:</p>
+                        <p><strong>Dra. Tania Marín Garza</strong><br>(Técnico del Laboratorio 103)</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Lugar:</strong> Lab. 103</p>
+                        <p><i class="fas fa-clock"></i> <strong>Horario:</strong> 9:00 - 14:00 h</p>
+                        <p><i class="fas fa-money-bill-wave"></i> <strong>Cuota:</strong> $50.00 MXN</p>
+                    </div>
+                </div>
+                <div class="registration-form">
+                    <h3>Formulario de Registro</h3>
+                    <p>Haz clic para acceder al formulario oficial:</p>
+                    
+                    <div class="google-form-container">
+                        <a href="https://forms.gle/wBzwBkuTrZkNafNK6" target="_blank" class="google-form-btn">
+                            <i class="fab fa-google" style="margin-right: 10px;"></i>
+                            Ir al Formulario
+                        </a>
+                        <p class="form-note">Serás redirigido al formulario oficial de Google Forms</p>
+                    </div>
+                                   
+                    <div class="registration-instructions" style="margin-top: 30px;">
+                        <h4>¿Cómo funciona?</h4>
+                        <p>1. Haz clic en el botón para acceder al formulario</p>
+                        <p>2. Completa todos los campos solicitados</p>
+                        <p>3. Envía tu información</p>
+                        <p>4. Acude al Laboratorio 103 para completar tu registro presencial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comité Organizador móvil -->
+    <section id="comite" class="committee">
+        <div class="container">
+            <h2>Comité Organizador</h2>
+            
+            <div class="committee-section">
+                <h3>Responsable</h3>
+                <div class="committee-members">
+                    <div class="committee-member">
+                        <h4>Dr. Raúl Colorado Peralta</h4>
+                        <p>Responsable del Foro</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="committee-section">
+                <h3>Integrantes</h3>
+                <div class="committee-members">
+                    <div class="committee-member">
+                        <h4>Dra. Delia Hernández Romero</h4>
+                    </div>
+                    <div class="committee-member">
+                        <h4>M.C. María Elizabeth Márquez López</h4>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dr. Rodolfo Peña Rodríguez</h4>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dr. José María Rivera Villanueva</h4>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Esmeralda Sánchez Pavón</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="committee-section">
+                <h3>Colaboradores</h3>
+                <div class="committee-members">
+                    <div class="committee-member">
+                        <h4>Dra. Aracely López Monteon</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Angelina Flores Parra</h4>
+                        <p>CINVESTAV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Lidia Elena Chiñas Rojas</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Sharon Rosete Luna</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Silvia Elena Castillo Blum</h4>
+                        <p>UNAM</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dra. Tania Marín Garza</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dr. Alfredo Alberto Morales Tapia</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dr. David Morales Morales</h4>
+                        <p>UNAM</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>Dr. Óscar Sánchez Aguirre</h4>
+                        <p>UV</p>
+                    </div>
+                    <div class="committee-member">
+                        <h4>M.I. Luz Del Carmen Schroeder Rodríguez</h4>
+                        <p>UV</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer móvil -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>XIII Foro de Química</h3>
+                    <p>Organizado por la <a href="https://www.uv.mx/orizaba/cq/" class="uv-link" target="_blank">Facultad de Ciencias Químicas UV</a>.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Facultad de Ciencias Químicas UV</p>
+                    <p><i class="fas fa-phone"></i> +52 272 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> foroquimica@uv.mx</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 XIII Foro de Tópicos de Química. Universidad Veracruzana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navegación suave
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Tabs del programa - CORREGIDO
+        const tabs = document.querySelectorAll('.tab');
+        const tabContents = document.querySelectorAll('.tab-content');
+        
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remover clase active de todas las tabs y contenidos
+                tabs.forEach(t => t.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+                
+                // Agregar clase active a la tab clickeada
+                tab.classList.add('active');
+                
+                // Mostrar el contenido correspondiente
+                const day = tab.getAttribute('data-day');
+                document.getElementById(day).classList.add('active');
+            });
+        });
+
+        // Carrusel de ponentes - CORREGIDO
+        const carousel = document.querySelector('.carousel');
+        const prevBtn = document.querySelector('.carousel-btn.prev');
+        const nextBtn = document.querySelector('.carousel-btn.next');
+        const speakerCards = document.querySelectorAll('.speaker-card');
+        let currentIndex = 0;
+        
+        function updateCarousel() {
+            const cardWidth = speakerCards[0].offsetWidth + 20; // Ancho + margen
+            carousel.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        }
+        
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < speakerCards.length - 1) {
+                currentIndex++;
+                updateCarousel();
+            }
+        });
+        
+        prevBtn.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateCarousel();
+            }
+        });
+
+        // Inicializar carrusel
+        updateCarousel();
+
+        // Ajustar carrusel al cambiar tamaño de ventana
+        window.addEventListener('resize', updateCarousel);
+    </script>
+</body>
+</html>
